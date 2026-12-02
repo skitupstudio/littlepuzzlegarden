@@ -4,7 +4,7 @@
 **Application ID:** com.littlepuzzlegarden.game  
 **Developer / Publisher:** SkitUpStudio  
 **Effective Date:** December 1, 2026  
-**Last Updated:** December 1, 2026
+**Last Updated:** December 2, 2026
 
 ## 1. About These Terms
 
@@ -60,7 +60,11 @@ See the Privacy Policy for details about local storage, system backups, and dele
 
 ## 8. Offline Play and External Services
 
-Installed puzzles, pictures, and music are available for offline play. An internet connection may be needed separately to buy or download the application, obtain updates, contact support, or view externally hosted documents.
+Installed puzzles, pictures, and music are available for offline play for up to 48 hours after successful Google Play licence verification. Initial verification and periodic renewal require an internet connection and a Google account entitled to the application. The app checks that it was installed through Google Play and signed with an accepted official distribution certificate. A copied, sideloaded, re-signed, unlicensed, or expired installation may be prevented from accessing gameplay.
+
+Licence checks and retries run in the background when Android permits and a network is available. A temporary connection error does not revoke a still-valid offline allowance, but cannot extend an expired allowance. A verified denial can revoke access. To resolve a problem, use the Google Play account that owns the app, install the official Play version, connect to the internet, or contact support. These checks do not erase saved puzzles. Clearing app data or reinstalling can require a fresh verification.
+
+An internet connection may also be needed to buy or download the application, obtain updates, contact support, or view externally hosted documents.
 
 Google Play, Android backup services, email providers, and websites you visit operate under their own terms and privacy policies. The application does not include advertising, social messaging, or a service for uploading a child's pictures or recordings.
 
