@@ -4,13 +4,13 @@
 **Application ID:** com.littlepuzzlegarden.game  
 **Developer / Publisher:** SkitUpStudio  
 **Effective Date:** December 1, 2026  
-**Last Updated:** December 1, 2026
+**Last Updated:** December 2, 2026
 
 ## 1. Introduction
 
 Little Puzzle Garden is a children's picture puzzle game developed and published by SkitUpStudio ("we", "us", or "our"). This Privacy Policy explains what information the game processes, what stays on your device, and how a parent or guardian can contact us.
 
-The game works offline after installation. It has no user accounts, advertisements, subscriptions, in-app purchases, social features, or chat. The game does not transmit gameplay information or personal information to SkitUpStudio.
+The game provides offline play for up to 48 hours following successful online Google Play licence verification. An internet connection is needed for initial verification and periodic renewal. It has no SkitUpStudio user accounts, advertisements, subscriptions, in-app purchases, social features, or chat. Gameplay information is not sent to SkitUpStudio.
 
 ## 2. Information Processed During Play
 
@@ -33,13 +33,21 @@ These records let the game remember progress and settings. They are not linked t
 
 The game does not ask for a child's name, age, date of birth, address, email address, phone number, photograph, or school information. It does not access your contacts, precise location, camera, microphone, personal photo library, or advertising identifier.
 
-The game does not contain advertising, behavioral analytics, Firebase, or cloud crash-reporting services. Its Android build does not request internet access. The pictures and music used during play are included in the application rather than downloaded from their credited sources during gameplay.
+The game does not contain advertising, behavioral analytics, Firebase, or cloud crash-reporting services. It uses internet, network-state, and Google Play licensing permissions for licence verification and background retries. Android background scheduling may use wake-lock and boot-completion permissions to resume pending checks; these do not provide access to your personal files, location, microphone, or contacts. Pictures and music are included in the application rather than downloaded from their credited sources during gameplay.
+
+### 2.4 Installation and Purchase Verification
+
+The application checks its installation source and signing certificate on the device to confirm that it is the official Google Play version. It asks the Google Play application to verify the signed-in user's entitlement to this paid application. Google processes the application package name, version, a randomly generated verification challenge, and account or technical information needed for its licensing service. Google's response includes an application-specific user identifier and licence status; the response is processed to verify access, not to create a SkitUpStudio profile.
+
+The game stores an encrypted verification record on the device containing verification and expiry times, remaining offline allowance, and licence status. A random installation identifier binds that record to the installation; it is not an advertising identifier or hardware identifier. The game does not retain Google's application-specific user identifier in the saved verification record. The encryption key is held in Android Keystore, and the verification files are stored in a location excluded from normal Android app backups.
+
+Checks run away from the gameplay thread when a connection is available. Background scheduling normally attempts renewal about every six hours and retries temporary failures; Android may delay or restrict background work. A successful verification permits up to 48 hours of offline play. Going offline does not renew that allowance. A signed unlicensed response, an expired allowance, or a failed installation or certificate check can prevent play until the issue is resolved. A network error alone does not erase an otherwise valid offline allowance. These checks do not delete puzzle progress.
 
 ## 3. How Information Is Used
 
 Information processed on your device is used to operate puzzles, display completion rewards, restore unfinished puzzles, remember preferences, and avoid repeating the first-move demonstration unnecessarily.
 
-If you contact us outside the game, we use the information in your message to respond, resolve the issue, and handle any related privacy or purchase request. We do not use gameplay information for advertising or profiling.
+Installation and licence information is used to verify legitimate access, maintain a limited offline allowance, and prevent unauthorized redistribution. If you contact us outside the game, we use your message to respond, resolve the issue, and handle related privacy or purchase requests. We do not use gameplay information for advertising or profiling.
 
 ## 4. Children's Privacy
 
@@ -53,7 +61,7 @@ Parents and guardians should contact us themselves if support is needed. Please 
 
 Little Puzzle Garden is a paid download. The price and payment terms are displayed by Google Play before purchase. There are no additional purchases or subscriptions inside the game.
 
-Google Play handles payment processing, downloads, purchase records, and application updates under Google's own terms and privacy policies. The game does not receive or store your full card details, UPI credentials, or payment account password. It does not include a separate in-game purchase or license-verification service.
+Google Play handles payment processing, downloads, purchase records, and application updates under Google's own terms and privacy policies. The game does not receive or store your full card details, UPI credentials, or payment account password. The game uses Google Play licence verification for this paid download; it does not include an in-app billing service or require a separate SkitUpStudio sign-in.
 
 If purchase information is made available to us through Google Play or provided by you for support, such as an order reference or purchase status, we use it only to address the purchase issue, process an applicable refund, or meet legal obligations.
 
@@ -69,7 +77,7 @@ Support correspondence is kept only while reasonably needed to respond, resolve 
 
 ## 7. Sharing and Third-Party Services
 
-We do not sell or rent personal information. The game does not share local progress or preferences with advertisers, analytics providers, or SkitUpStudio servers.
+We do not sell or rent personal information. The game does not share local puzzle progress or preferences with advertisers, analytics providers, or SkitUpStudio servers. Purchase verification is handled by Google Play as described above; SkitUpStudio does not run a separate verification server.
 
 Services you use separately, including Google Play, Android backup services, your email provider, and the website hosting this policy, may process information under their own policies. For example, visiting a policy hosted on GitHub is subject to GitHub's privacy practices; it does not add tracking to the offline game.
 
@@ -79,9 +87,9 @@ We may disclose information received outside the game if required by applicable 
 
 ## 8. Device Storage and Android Backups
 
-Saved progress and settings remain in the application's device storage until they are removed. The game may keep an additional local copy of progress to recover from an interrupted save. This is not an online backup operated by SkitUpStudio.
+Saved progress and settings remain in the application's device storage until they are removed. The encrypted licence record is retained until it is replaced by a later verification or removed by clearing app data or uninstalling; expiry of its offline allowance does not automatically erase the record. The game may keep an additional local copy of progress to recover from an interrupted save. This is not an online backup operated by SkitUpStudio.
 
-Depending on your Android device, Google Account, and backup settings, Android or your device provider may include application files and preferences in system backups or device transfers. These services are controlled by your device settings and their providers. They may restore earlier progress after reinstallation or a device change. SkitUpStudio does not operate or access those backups.
+Depending on your Android device, Google Account, and backup settings, Android or your device provider may include application files and preferences in system backups or device transfers. These services are controlled by your device settings and their providers. They may restore earlier progress after reinstallation or a device change. SkitUpStudio does not operate or access those backups. Licence verification records and their installation binding are excluded from normal app backups, so a new installation or device may require fresh online verification even when puzzle progress is restored.
 
 ## 9. Deleting Progress and Other Information
 
@@ -93,7 +101,7 @@ There is no SkitUpStudio game account to delete. We cannot remotely retrieve or 
 
 ## 10. Security
 
-The game uses Android's application storage controls for local saves and does not provide remote access to those saves. It does not separately encrypt progress files. Device locks, operating-system updates, and backup settings also affect the security of information on your device.
+The game uses Android's application storage controls for local saves and does not provide remote access to those saves. Purchase-verification records use authenticated AES-GCM encryption with a key held in Android Keystore. Puzzle progress files are not separately encrypted. Device locks, operating-system updates, and backup settings also affect the security of information on your device.
 
 We limit use of support information to the purposes described in this policy. No device, storage system, or email service can guarantee absolute security.
 
